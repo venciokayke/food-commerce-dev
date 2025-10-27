@@ -20,7 +20,7 @@ export function Sidebar() {
   return (
     <Container isMenuOpen={menuOpen}>
       { <button type='button' onClick={handleToggleMenu}>
-        <img src={menuImg} alt='Menu' />
+        <img src={menuImg} alt='Abrir e fechar o menu' />
       </button> }
       <nav>
         <ul>
@@ -37,13 +37,13 @@ export function Sidebar() {
             </NavLink>
           </li>
           <li>
-            <NavLink to='drinks'>
+            <NavLink to='bebidas'>
               <SodaPopIcon />
               <span>Bebidas</span>
             </NavLink>
           </li>
           <li>
-            <NavLink to='ice-creams'>
+            <NavLink to='sobremesas'>
               <IceCreamIcon />
               <span>Sobremesas</span>
             </NavLink>
