@@ -1,3 +1,4 @@
+import { darken } from 'polished'
 import styled from 'styled-components'
 
 interface ContainerProps {
@@ -53,6 +54,10 @@ export const Container = styled.aside<ContainerProps>`
           width: 4rem;
           height: 4rem;
           transition: fill 0.3s;
+
+          &:hover{
+            fill: ${darken(.1, '#FCC419')}
+          }
         }
 
         span {

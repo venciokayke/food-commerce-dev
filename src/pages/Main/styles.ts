@@ -1,4 +1,4 @@
-import styled from 'styled-components'
+import styled from "styled-components";
 
 export const Container = styled.main`
   width: 100%;
@@ -18,15 +18,14 @@ export const Container = styled.main`
       margin-bottom: 2rem;
     }
 
-    @media (max-width: 720px){
+    @media (max-width: 720px) {
       display: flex;
       flex-direction: column;
       padding-bottom: 8rem;
 
-      img{
+      img {
         align-self: center;
       }
     }
   }
-`
-
+`;
