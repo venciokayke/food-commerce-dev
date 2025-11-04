@@ -1,8 +1,8 @@
-import { darken } from 'polished'
-import styled from 'styled-components'
+import { darken } from "polished";
+import styled from "styled-components";
 
 interface ContainerProps {
-  isMenuOpen: boolean
+  isMenuOpen: boolean;
 }
 
 export const Container = styled.aside<ContainerProps>`
@@ -54,10 +54,6 @@ export const Container = styled.aside<ContainerProps>`
           width: 4rem;
           height: 4rem;
           transition: fill 0.3s;
-
-          &:hover{
-            fill: ${darken(.1, '#FCC419')}
-          }
         }
 
         span {
@@ -66,9 +62,18 @@ export const Container = styled.aside<ContainerProps>`
           transition: color 0.3s;
         }
 
+        &:hover {
+          svg {
+            fill: ${darken(0.1, "#FCC419")};
+          }
+          span {
+            color: ${darken(0.1, "#FCC419")};
+          }
+        }
+
         &.active {
           &::after {
-            content: '';
+            content: "";
             position: absolute;
             left: 0;
             top: 50%;
@@ -141,4 +146,4 @@ export const Container = styled.aside<ContainerProps>`
       }
     }
   }
-`
+`;
