@@ -1,0 +1,141 @@
+{
+  "burgers": [
+    {
+      "id": 1,
+      "snack": "burger",
+      "name": "Fiat 147",
+      "description": "Hambúrguer grelhado, queijo, alface, tomate e maionese especial no pão artesanal.",
+      "price": 16.9,
+      "image": "https://i.postimg.cc/Pxy37gYj/fiatburger.jpg"
+    },
+    {
+      "id": 2,
+      "snack": "burger",
+      "name": "Ford Galaxie",
+      "description": "Pão artesanal, hambúrguer alto, cheddar cremoso, bacon crocante e cebolas caramelizadas.",
+      "price": 24.9,
+      "image": "https://i.postimg.cc/Jnx6FfZW/galaxieburger.jpg"
+    },
+    {
+      "id": 3,
+      "snack": "burger",
+      "name": "Uno Turbo",
+      "description": "Hambúrguer grelhado, queijo prato, alface americana, molho da casa, tomate e ovo frito.",
+      "price": 18.5,
+      "image": "https://i.postimg.cc/BvgRWPfp/uno-Turbo.jpg"
+    },
+    {
+      "id": 4,
+      "snack": "burger",
+      "name": "Fusca Raiz",
+      "description": "Dois peitos de frango empanado, cheddar, alface, tomate, picles e maionese da casa.",
+      "price": 27.9,
+      "image": "https://i.postimg.cc/q7LWf6HL/fusca-Raiz.jpg"
+    }
+  ],
+
+  "pizzas": [
+    {
+      "id": 1,
+      "snack": "pizza",
+      "name": "Margherita",
+      "description": "Molho de tomate, queijo muçarela, tomate em rodelas e manjericão fresco.",
+      "price": 42.0,
+      "image": "https://i.postimg.cc/gJsS7C8r/pizza-Marguerita.jpg"
+    },
+    {
+      "id": 2,
+      "snack": "pizza",
+      "name": "Calabresa",
+      "description": "Queijo muçarela, linguiça calabresa fatiada e cebola.",
+      "price": 44.0,
+      "image": "https://i.postimg.cc/NMDJn3mY/pizza-Calabresa.jpg"
+    },
+    {
+      "id": 3,
+      "snack": "pizza",
+      "name": "Quatro Queijos",
+      "description": "Queijo muçarela, parmesão, gorgonzola e catupiry sobre molho especial.",
+      "price": 48.0,
+      "image": "https://i.postimg.cc/ZKvr1khm/quatro-Queijos.jpg"
+    },
+    {
+      "id": 4,
+      "snack": "pizza",
+      "name": "Frango com Catupiry",
+      "description": "Frango desfiado, catupiry cremoso, queijo muçarela e azeitonas pretas.",
+      "price": 46.5,
+      "image": "https://i.postimg.cc/gJwyyrdf/frango-Catupiry.jpg"
+    }
+  ],
+
+  "bebidas": [
+    {
+      "id": 1,
+      "snack": "drink",
+      "name": "Coca-Cola Lata",
+      "description": "Refrigerante gelado, 350ml.",
+      "price": 6.0,
+      "image": "https://i.postimg.cc/rmjnHBWv/cocalata.jpg"
+    },
+    {
+      "id": 2,
+      "snack": "drink",
+      "name": "Red Bull",
+      "description": "RedBull original, 250ml.",
+      "price": 8.0,
+      "image": "https://i.postimg.cc/gJsS7C8J/redbull.jpg"
+    },
+    {
+      "id": 3,
+      "snack": "drink",
+      "name": "Suco de Laranja",
+      "description": "Suco natural, 300ml.",
+      "price": 8.0,
+      "image": "https://i.postimg.cc/ydrZbjQx/OJ.jpg"
+    },
+    {
+      "id": 4,
+      "snack": "drink",
+      "name": "Água Mineral",
+      "description": "Água mineral sem gás, 500ml.",
+      "price": 4.5,
+      "image": "https://i.postimg.cc/B6wKVpYv/agua.jpg"
+    }
+  ],
+
+  "sobremesas": [
+    {
+      "id": 1,
+      "snack": "dessert",
+      "name": "Crepe de Nutella e Morango",
+      "description": "Crepe fino e dourado recheado com Nutella cremosa e morangos frescos.",
+      "price": 16.0,
+      "image": "https://i.postimg.cc/fLC2PGms/crepenutella.jpg"
+    },
+    {
+      "id": 2,
+      "snack": "dessert",
+      "name": "Shake de Oreo",
+      "description": "Shake cremoso de sorvete de baunilha batido com pedaços de biscoito Oreo e calda de chocolate.",
+      "price": 15.0,
+      "image": "https://i.postimg.cc/xC5xZwM8/shakeoreo.jpg"
+    },
+    {
+      "id": 3,
+      "snack": "dessert",
+      "name": "Brownie",
+      "description": "Brownie quente com pedaços de chocolate, servido com sorvete de baunilha e calda de chocolate.",
+      "price": 12.0,
+      "image": "https://i.postimg.cc/T3dwZPcN/Brownie.jpg"
+    },
+    {
+      "id": 4,
+      "snack": "dessert",
+      "name": "Pudim de Leite",
+      "description": "Clássico pudim de leite condensado com calda de caramelo.",
+      "price": 10.0,
+      "image": "https://i.postimg.cc/fTSx64hN/pudim.jpg"
+    }
+  ]
+}
